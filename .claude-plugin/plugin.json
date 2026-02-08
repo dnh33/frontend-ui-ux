@@ -1,0 +1,23 @@
+{
+  "name": "frontend-ui-ux",
+  "description": "Designer-turned-developer agent for crafting stunning webshop UI/UX. Combines aesthetic excellence with conversion optimization, accessibility compliance, and 2026 visual trends.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Njord Soelv"
+  },
+  "keywords": [
+    "frontend",
+    "ui",
+    "ux",
+    "designer",
+    "webshop",
+    "conversion",
+    "accessibility",
+    "e-commerce",
+    "product-pages",
+    "checkout",
+    "visual-design",
+    "motion",
+    "typography"
+  ]
+}
